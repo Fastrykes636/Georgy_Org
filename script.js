@@ -30,11 +30,12 @@ document.getElementById('joinForm').addEventListener('submit', event => {
   );
 
   // Укажи здесь рабочую почту руководителя кружка.
-  const clubEmail = 'УКАЖИТЕ_ПОЧТУ_РУКОВОДИТЕЛЯ';
-  if (clubEmail === 'УКАЖИТЕ_ПОЧТУ_РУКОВОДИТЕЛЯ') {
+  const clubEmail = 'mihanoshina88@mail.ru';
+  if (clubEmail === 'mihanoshina88@mail.ru') {
     document.getElementById('formMessage').textContent =
-      'Форма заполнена. Чтобы отправка работала, открой script.js и укажи почту руководителя вместо УКАЖИТЕ_ПОЧТУ_РУКОВОДИТЕЛЯ.';
+      'Форма заполнена. Чтобы отправка работала, открой script.js и укажи почту руководителя вместо mihanoshina88@mail.ru.';
     return;
   }
   window.location.href = `mailto:${clubEmail}?subject=${subject}&body=${body}`;
 });
+
